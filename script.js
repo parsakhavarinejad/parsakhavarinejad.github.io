@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', function () {
             role: 'Business Data Analyst',
             company: 'SPO(P.J.S)Co.',
             period: 'Aug 2026 - Present',
-            location: 'Tehran, Iran (Part-time)',
+            location: 'Tehran, Iran',
             details: [
                 'Consult with business stakeholders to design and establish KPIs across business functions, ensuring alignment with strategic and operational objectives.',
                 'Support data-driven decision-making and Decision Support Systems (DSS) by transforming business data into actionable insights.',
@@ -17,22 +17,8 @@ document.addEventListener('DOMContentLoaded', function () {
             ]
         },
         {
-            id: 'persian-garden',
-            role: 'Business Data Analyst',
-            company: 'Persian Garden Studio',
-            period: 'Jun 2026 - Present',
-            location: 'Tehran, Iran (Part-time)',
-            details: [
-                'Built data pipelines using Python, dbt, PostgreSQL, Airflow, and Docker to support analytics across hospitality and real-estate business lines.',
-                'Developed Power BI sales dashboards for cafe, hotel, and restaurant operations, processing hundreds of transactions/records and surfacing over 20 KPIs per vertical.',
-                'Built a separate analytics dashboard tracking progress and performance across 5 architectural projects.',
-                'Designed sector-specific KPI frameworks adopted across 4 business units for performance tracking.',
-                'Supported supply chain and inventory planning using dashboard-derived demand signals, reducing stockouts/waste/planning time by about 26%.'
-            ]
-        },
-        {
             id: 'sadtunnel',
-            role: 'Python Automation Developer',
+            role: 'Python Developer',
             company: 'Sadd Tunnel Pars',
             period: 'May 2026 - Present',
             location: 'Tehran, Iran (Contract)',
@@ -41,6 +27,19 @@ document.addEventListener('DOMContentLoaded', function () {
                 'Automate data processing, calculation, and analysis workflows to improve efficiency and reduce manual processing.'
             ]
         },
+        {
+            id: 'persian-garden',
+            role: 'Business Data Analyst',
+            company: 'Persian Garden Studio',
+            period: 'Jun 2026 - Sep 2026',
+            location: 'Tehran, Iran (Contract)',
+            details: [
+                'Built data pipelines using Python, dbt, PostgreSQL, Airflow, and Docker to support analytics across hospitality and real-estate business lines.',
+                'Developed Power BI sales dashboards for cafe, hotel, and restaurant operations, processing hundreds of transactions/records and surfacing over 20 KPIs per vertical.',
+                'Supported supply chain and inventory planning using dashboard-derived demand signals, reducing stockouts/waste/planning time by about 26%.'
+            ]
+        },
+
         {
             id: 'matt3r',
             role: 'Machine Learning Engineer',
