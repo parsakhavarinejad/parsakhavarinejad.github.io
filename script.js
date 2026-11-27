@@ -1,114 +1,125 @@
 document.addEventListener('DOMContentLoaded', function () {
     // --- DATA OBJECTS ---
     const experienceData = [
-        {
-            id: 'spo',
-            role: 'Business Data Analyst',
-            company: 'SPO(P.J.S)Co.',
-            period: 'Aug 2026 - Present',
-            location: 'Tehran, Iran',
-            details: [
-                'Consult with business stakeholders to design and establish KPIs across business functions, ensuring alignment with strategic and operational objectives.',
-                'Support data-driven decision-making and Decision Support Systems (DSS) by transforming business data into actionable insights.',
-                'Design, develop, and maintain interactive Power BI dashboards and reporting solutions for management and operational teams.',
-                'Analyze and optimize business processes, including inventory management, workforce planning, sales, operations, and performance management.',
-                'Build demand forecasting models to support capacity planning, inventory decisions, resource allocation, and operational planning.',
-                'Translate complex analytical findings into clear business recommendations for management and decision-makers.'
-            ]
-        },
-        {
-            id: 'sadtunnel',
-            role: 'Python Developer',
-            company: 'Sadd Tunnel Pars',
-            period: 'May 2026 - Present',
-            location: 'Tehran, Iran (Contract)',
-            details: [
-                'Develop Python programs for automated rock discontinuity extraction and geological log post-processing in mining engineering projects.',
-                'Automate data processing, calculation, and analysis workflows to improve efficiency and reduce manual processing.'
-            ]
-        },
-        {
-            id: 'persian-garden',
-            role: 'Business Data Analyst',
-            company: 'Persian Garden Studio',
-            period: 'Jun 2026 - Sep 2026',
-            location: 'Tehran, Iran (Contract)',
-            details: [
-                'Built data pipelines using Python, dbt, PostgreSQL, Airflow, and Docker to support analytics across hospitality and real-estate business lines.',
-                'Developed Power BI sales dashboards for cafe, hotel, and restaurant operations, processing hundreds of transactions/records and surfacing over 20 KPIs per vertical.',
-                'Supported supply chain and inventory planning using dashboard-derived demand signals, reducing stockouts/waste/planning time by about 26%.'
-            ]
-        },
-
-        {
-            id: 'matt3r',
-            role: 'Machine Learning Engineer',
-            company: 'MATT3R',
-            period: 'Mar 2025 - Sep 2025',
-            location: 'Vancouver, BC, Canada (Remote)',
-            details: [
-                'Designed and deployed real-time machine learning models for IMU signal processing, enabling vehicle maneuver detection on several vehicle platforms including Tesla EVs.',
-                'Built and optimized models for low-latency inference on edge devices in production.',
-                'Deployed models to production and monitored live performance, reducing error rate by ~5%.',
-                'Conducted R&D on feature engineering, model optimization, and signal processing techniques for embedded ML applications.',
-                'Collaborated cross-functionally with Computer Vision, Audio, embedded, and product teams across a distributed international team.'
-            ]
-        },
-        {
-            id: 'aria',
-            role: 'Data Analyst and Planning Consultant',
-            company: 'AriaShahd Saedinia',
-            period: 'Apr 2024 - Apr 2026',
-            location: 'Tehran, Iran',
-            details: [
-                'Built Power BI dashboards for sales trend and supply chain analysis, supporting decision-making for 12 stakeholders/business units.',
-                'Developed sales forecasting pipeline, decreasing wastage and improving operations/supplies by 30% in total.',
-                'Designed and managed PostgreSQL databases and dataflows to support forecasting and reporting pipelines.',
-                'Led weekly S&OP meetings, aligning cross-functional planning and execution across 12 teams.',
-                'Improved production planning efficiency by 30% through demand forecasting integration into supply chain workflows.'
-            ]
-        },
-        {
-            id: 'bitex',
-            role: 'Junior AI Developer',
-            company: 'BITEX',
-            period: 'Oct 2022 - Aug 2023',
-            location: 'Tehran, Iran',
-            details: [
-                'Built an automated cryptocurrency trading system combining rule-based logic, machine learning, and reinforcement learning, as part of a cross-functional AI team.',
-                'Researched and optimized forecasting algorithms for high-frequency trading, improving prediction accuracy by 5% over baseline.',
-                'Designed a PostgreSQL system for real-time and historical market data ingestion, supporting over 50 trading pairs/data streams.',
-                'Validated hybrid trading strategies via backtesting, forward testing, and A/B experiments.'
-            ]
-        }
-    ];
+    {
+        id: 'spo',
+        role: 'Business Data Analyst',
+        company: 'SPO(P.J.S)Co.',
+        period: 'Aug 2026 - Present',
+        location: 'Tehran, Iran',
+        details: [
+            'Consult with business stakeholders to design and establish KPIs across business functions, ensuring alignment with strategic and operational objectives.',
+            'Support data-driven decision-making and Decision Support Systems (DSS) by transforming business data into actionable insights.',
+            'Design, develop, and maintain interactive Power BI dashboards and reporting solutions for management and operational teams.',
+            'Analyze and optimize business processes, including inventory management, workforce planning, sales, operations, and performance management.',
+            'Build demand forecasting models to support capacity planning, inventory decisions, resource allocation, and operational planning.',
+            'Translate complex analytical findings into clear business recommendations for management and decision-makers.'
+        ]
+    },
+    {
+        id: 'sadtunnel',
+        role: 'Python Developer',
+        company: 'Sadd Tunnel Pars',
+        period: 'May 2026 - Present',
+        location: 'Tehran, Iran (Contract)',
+        details: [
+            'Develop Python programs for automated rock discontinuity extraction and geological log post-processing in mining engineering projects.',
+            'Automate data processing, calculation, and analysis workflows to improve efficiency and reduce manual processing.'
+        ]
+    },
+    {
+        id: 'persian-garden',
+        role: 'Business Data Analyst',
+        company: 'Persian Garden Studio',
+        period: 'Jun 2026 - Sep 2026',
+        location: 'Tehran, Iran (Contract)',
+        details: [
+            'Built data pipelines using Python, dbt, PostgreSQL, Airflow, and Docker to support analytics across hospitality and real-estate business lines.',
+            'Developed Power BI sales dashboards for cafe, hotel, and restaurant operations, processing hundreds of transactions/records and surfacing over 20 KPIs per vertical.',
+            'Supported supply chain and inventory planning using dashboard-derived demand signals, reducing stockouts/waste/planning time by about 26%.',
+            'Designed KPI frameworks across business functions to support performance measurement and strategic decision-making.',
+            'Developed data-driven decision support systems to transform operational data into actionable business insights.',
+            'Analyzed and optimized business processes across inventory, workforce, sales, and operations.'
+        ]
+    },
+    {
+        id: 'matt3r',
+        role: 'Machine Learning Engineer',
+        company: 'MATT3R',
+        period: 'Mar 2025 - Sep 2025',
+        location: 'Vancouver, BC, Canada (Remote)',
+        details: [
+            'Designed and deployed real-time machine learning models for IMU signal processing on the K3Y device, enabling vehicle maneuver detection on several vehicle platforms including Tesla EVs.',
+            'Built and optimized models for low-latency inference on edge devices in production.',
+            'Deployed models to production and monitored live performance, reducing error rate by ~5%.',
+            'Conducted R&D on feature engineering, model optimization, and signal processing techniques for embedded ML applications.',
+            'Collaborated cross-functionally with Computer Vision, Audio, embedded, and product teams across a distributed international team.'
+        ]
+    },
+    {
+        id: 'aria',
+        role: 'Data Analyst and Planning Consultant',
+        company: 'AriaShahd Saedinia',
+        period: 'Apr 2024 - Apr 2026',
+        location: 'Tehran, Iran',
+        details: [
+            'Built Power BI dashboards for sales trend and supply chain analysis, supporting decision-making for 12 stakeholders/business units.',
+            'Developed sales forecasting pipeline, decreasing wastage and improving operations/supplies by 30% in total.',
+            'Designed and managed PostgreSQL databases and dataflows to support forecasting and reporting pipelines.',
+            'Supported supply chain planning, demand analysis, and operational decision-making through data analysis and reporting.',
+            'Led weekly S&OP meetings, aligning cross-functional planning and execution across 12 teams.',
+            'Improved production planning efficiency by 30% through demand forecasting integration into supply chain workflows.'
+        ]
+    },
+    {
+        id: 'bitex',
+        role: 'Junior AI Developer',
+        company: 'BITEX',
+        period: 'Oct 2022 - Aug 2023',
+        location: 'Tehran, Iran',
+        details: [
+            'Built an automated cryptocurrency trading system combining rule-based logic, machine learning, and reinforcement learning, as part of a cross-functional AI team.',
+            'Researched and optimized forecasting algorithms for high-frequency trading, improving prediction accuracy by 5% over baseline.',
+            'Designed a PostgreSQL system for real-time and historical market data ingestion, supporting over 50 trading pairs/data streams.',
+            'Validated hybrid trading strategies via backtesting, forward testing, and A/B experiments.'
+        ]
+    }
+];
 
     const educationData = [
-        {
-            id: 'msc',
-            degree: 'MSc in Industrial Engineering, Operations Research',
-            university: 'Tarbiat Modares University',
-            period: 'Sep 2022 - Jun 2025',
-            location: 'Tehran, Iran',
-            details: [
-                '<strong>Thesis:</strong> A Deep Learning Approach for Echocardiography Video Super-Resolution.',
-                '<strong>Courses:</strong> Deep Learning, Data Mining, Integer Programming, Multivariate Statistical Analysis, Design of Experiments, Queuing Theory, Sequencing and Scheduling, Facility Layout',
-                '<strong>Teaching Assistant:</strong> Deep Learning (Fall 2024), Data Mining (Fall 2024 & Winter 2025).'
-            ]
-        },
-        {
-            id: 'bsc',
-            degree: 'BSc in Applied Mathematics',
-            university: 'University of Tehran',
-            period: 'Sep 2017 - Feb 2022',
-            location: 'Tehran, Iran',
-            details: [
-                '<strong>Capstone Project:</strong> A Hybrid Deep Learning Approach for Stock Price Prediction.',
-                '<strong>Courses:</strong> Linear Optimization 1&2, Non-linear Optimization, Basic and Advanced Python, Data Mining Algorithms, Graph Theory, Basic and Advanced Linear Algebra, Probability and Statistics, Game Theory 1&2, Mathematical Laboratory',
-                '<strong>Teaching Assistant:</strong> Calculus 1 & 2, Differential Equations, Game Theory 1.'
-            ]
-        }
-    ];
+    {
+        id: 'phd',
+        degree: 'PhD in Industrial Engineering (Optimization, E-Commerce)',
+        university: 'Iran University of Science and Technology',
+        period: 'Sep 2026 - Present',
+        location: 'Tehran, Iran',
+        details: []
+    },
+    {
+        id: 'msc',
+        degree: 'MSc in Industrial Engineering, Operations Research',
+        university: 'Tarbiat Modares University',
+        period: 'Sep 2022 - Jun 2025',
+        location: 'Tehran, Iran',
+        details: [
+            '<strong>Thesis:</strong> A Deep Learning Approach for Echocardiography Video Super-Resolution.',
+            '<strong>Courses:</strong> Deep Learning, Data Mining, Integer Programming, Multivariate Statistical Analysis, Design of Experiments, Queuing Theory, Sequencing and Scheduling, Facility Layout',
+            '<strong>Teaching Assistant:</strong> Deep Learning (Fall 2024), Data Mining (Fall 2024 & Winter 2025).'
+        ]
+    },
+    {
+        id: 'bsc',
+        degree: 'BSc in Applied Mathematics',
+        university: 'University of Tehran',
+        period: 'Sep 2017 - Feb 2022',
+        location: 'Tehran, Iran',
+        details: [
+            '<strong>Capstone Project:</strong> A Hybrid Deep Learning Approach for Stock Price Prediction.',
+            '<strong>Courses:</strong> Linear Optimization 1&2, Non-linear Optimization, Basic and Advanced Python, Data Mining Algorithms, Graph Theory, Basic and Advanced Linear Algebra, Probability and Statistics, Game Theory 1&2, Mathematical Laboratory',
+            '<strong>Teaching Assistant:</strong> Calculus 1 & 2, Differential Equations, Game Theory 1.'
+        ]
+    }
+];
 
     const skillsData = {
         'Machine Learning & AI': ['TensorFlow', 'PyTorch', 'Scikit-learn', 'MLflow', 'ML & Deep Learning Architectures', 'Computer Vision', 'Time Series Analysis'],
