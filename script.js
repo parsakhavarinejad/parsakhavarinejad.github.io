@@ -63,8 +63,7 @@ document.addEventListener('DOMContentLoaded', function () {
         period: 'Apr 2024 - Apr 2026',
         location: 'Tehran, Iran',
         details: [
-            'Built Power BI dashboards for sales trend an
-    },d supply chain analysis, supporting decision-making for 12 stakeholders/business units.',
+            'Built Power BI dashboards for sales trend and supply chain analysis, supporting decision-making for 12 stakeholders/business units.',
             'Developed sales forecasting pipeline, decreasing wastage and improving operations/supplies by 30% in total.',
             'Designed and managed PostgreSQL databases and dataflows to support forecasting and reporting pipelines.',
             'Supported supply chain planning, demand analysis, and operational decision-making through data analysis and reporting.',
